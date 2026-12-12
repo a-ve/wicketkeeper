@@ -7,7 +7,7 @@ COPY ./client/src ./src
 
 RUN npm i && npm run build:fast && npm run build:slow
 
-FROM golang:1.23-alpine3.22 AS builder
+FROM golang:1.26-alpine3.22 AS builder
 
 WORKDIR /app
 
